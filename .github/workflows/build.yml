@@ -28,7 +28,7 @@ jobs:
       - name: Ensure Android project files exist
         run: |
           if [ ! -f "android/build.gradle" ] && [ ! -f "android/build.gradle.kts" ]; then
-            flutter create --platforms=android --org com.efootballbd.app .
+            flutter create --platforms=android --project-name efootball_tournament_bd --org com.efootballbd.app .
           fi
 
       - name: Install dependencies
